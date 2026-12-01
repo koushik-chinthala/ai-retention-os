@@ -29,8 +29,7 @@ export default function GlobalError({
             </p>
           </div>
           <Button variant="signal" onClick={() => reset()}>
-            Try again
-          </Button>
+          do not try </Button>
         </div>
       </body>
     </html>
